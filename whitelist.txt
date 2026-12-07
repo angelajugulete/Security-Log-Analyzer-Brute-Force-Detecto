@@ -1,0 +1,2 @@
+# IP-uri interne de incredere (ignorate la scanare)
+10.0.0.100
